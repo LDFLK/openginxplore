@@ -257,7 +257,7 @@ export default function GazetteTimeline({ multiSelect = false, multiSelectedDate
                               item.gazetteId.map((id, index) => (
                                 <li key={id}>
                                   <a
-                                    href={`${window?.configs?.gazetteSources}${item.date.split("-")[0]}/${parseInt(item.date.split("-")[1], 10)}/${id}_E.pdf`}
+                                    href={window?.configs?.gazetteSources}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="hover:text-accent text-md"
